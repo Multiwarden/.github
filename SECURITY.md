@@ -12,6 +12,7 @@ Report it privately through GitHub, in the repository it concerns: open the repo
 
 - Browser extension: [report a vulnerability](https://github.com/multiwarden/clients/security/advisories/new)
 - Android app: [report a vulnerability](https://github.com/multiwarden/android/security/advisories/new)
+- iOS app: [report a vulnerability](https://github.com/multiwarden/ios/security/advisories/new)
 - Website: [report a vulnerability](https://github.com/multiwarden/multiwarden/security/advisories/new)
 
 Please include what an attacker can do, the steps to reproduce it, and the version you tested.
