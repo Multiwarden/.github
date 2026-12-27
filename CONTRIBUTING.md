@@ -4,6 +4,7 @@ Thanks for helping out. Each repository has its own guide with the details:
 
 - [Browser extension and desktop app](https://github.com/multiwarden/clients/blob/main/.github/CONTRIBUTING.md)
 - [Android app](https://github.com/multiwarden/android/blob/main/.github/CONTRIBUTING.md)
+- [iOS app](https://github.com/multiwarden/ios/blob/main/.github/CONTRIBUTING.md)
 
 For the website ([multiwarden/multiwarden](https://github.com/multiwarden/multiwarden)), fork the
 repository, make your change on a branch, check it with `npm run build` in `site/`, and open a

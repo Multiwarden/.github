@@ -17,6 +17,7 @@ hooks, so every Bitwarden release can be brought in automatically.
 | --------------------------------------------------------------------- | ---------------------------------------- |
 | [multiwarden/clients](https://github.com/multiwarden/clients)         | The browser extension and desktop app    |
 | [multiwarden/android](https://github.com/multiwarden/android)         | The Android app                          |
+| [multiwarden/ios](https://github.com/multiwarden/ios)                 | The iOS app (in development)             |
 | [multiwarden/multiwarden](https://github.com/multiwarden/multiwarden) | The website, logos and store screenshots |
 
 **Found a bug?** Open an issue in the repository of the app it happens in. **Found a security
